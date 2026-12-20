@@ -2,7 +2,7 @@
 
 在[哔哩哔哩动态的视频投稿页](https://t.bilibili.com/?tab=video)补充秒级投稿时间，给视频留下阅读书签，刷新或重开后继续看；也可以直接选择最近十天内的日期和时间，返回附近视频。
 
-**当前版本：1.3.0** · **北京时间** · **MIT（宽松开源许可）**
+**当前版本：1.3.0** · **北京时间** · **MITNC-1.0**
 
 **[安装／更新脚本](https://raw.githubusercontent.com/SiH-zh/bilibili-dynamic-bookmarks/main/bilibili-dynamic-bookmarks.user.js)** · [打开动态视频页](https://t.bilibili.com/?tab=video) · [全部版本](https://github.com/SiH-zh/bilibili-dynamic-bookmarks/releases) · [反馈问题](https://github.com/SiH-zh/bilibili-dynamic-bookmarks/issues)
 
@@ -144,6 +144,8 @@ npm test
 - [发布指南](docs/发布指南.md)
 - [参与贡献](CONTRIBUTING.md)
 - [安全与隐私](SECURITY.md)
-- [MIT标准许可证（宽松开源许可）](LICENSE) · [许可证中文译文](LICENSE.zh-CN)
+- 当前默认分支采用 [MITNC-1.0](LICENSE)，附[中文对照](LICENSE.zh-CN)。
+
+已发布版本的许可见对应版本附带的许可证。
 
 本项目与哔哩哔哩官方无隶属关系。

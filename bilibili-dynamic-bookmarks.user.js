@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         哔哩哔哩网站动态页：精准时间显示与视频书签跳转
 // @namespace    urn:bilibili-dynamic-bookmarks
-// @version      1.3.0
+// @version      1.3.1
 // @author       SiH-zh
 // @homepageURL  https://github.com/SiH-zh/bilibili-dynamic-bookmarks
 // @supportURL   https://github.com/SiH-zh/bilibili-dynamic-bookmarks/issues
@@ -112,7 +112,7 @@ is furnished to do so, subject to the following conditions:
 (function () {
   'use strict';
 
-  const VERSION = '1.3.0';
+  const VERSION = '1.3.1';
   const SCHEMA = 1;
   const PREFIX = 'bdb.v1.account.';
   const CARD = '.bili-dyn-list__item';
@@ -712,8 +712,7 @@ is furnished to do so, subject to the following conditions:
     .bdb-status {white-space:pre-line;border-top:1px solid var(--line_regular,#eee);padding-top:10px;font-size:12px;overflow-wrap:anywhere}
     .bdb-time.bili-ellipsis {white-space:normal!important;overflow:visible!important;text-overflow:clip!important}
     .bdb-exact {color:var(--text2,#61666d);white-space:nowrap}
-    .bdb-menu-item {display:block;width:100%;text-align:left;background:none;border:0;font:inherit;color:inherit;cursor:pointer;padding:10px 16px;white-space:nowrap}
-    .bdb-menu-item:hover {background:var(--bg2,#f1f2f3);color:#00aeec}
+    .bdb-menu-item {width:100%;text-align:left;background:none;border:0;font-family:inherit;font-weight:inherit;cursor:pointer;white-space:nowrap}
     .bdb-menu-item:disabled {color:var(--text3,#9499a0);cursor:default}
     .bdb-highlight {outline:3px solid #00aeec!important;outline-offset:4px;border-radius:6px}
     .bdb-overlay {position:fixed;inset:0;z-index:100001;background:#0007;display:flex;align-items:center;justify-content:center;padding:24px}

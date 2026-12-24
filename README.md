@@ -2,7 +2,7 @@
 
 在[哔哩哔哩动态的视频投稿页](https://t.bilibili.com/?tab=video)补充秒级投稿时间，给视频留下阅读书签，刷新或重开后继续看；也可以直接选择最近十天内的日期和时间，返回附近视频。
 
-**当前版本：1.3.0** · **北京时间** · **MITNC-1.0**
+**当前版本：1.3.1** · **北京时间** · **MITNC-1.0**
 
 **[安装／更新脚本](https://raw.githubusercontent.com/SiH-zh/bilibili-dynamic-bookmarks/main/bilibili-dynamic-bookmarks.user.js)** · [打开动态视频页](https://t.bilibili.com/?tab=video) · [全部版本](https://github.com/SiH-zh/bilibili-dynamic-bookmarks/releases) · [反馈问题](https://github.com/SiH-zh/bilibili-dynamic-bookmarks/issues)
 
@@ -10,7 +10,7 @@
 
 > 上图为界面示意，使用演示数据；实际布局跟随网站和浏览器窗口变化。
 
-46项自动化测试通过，并已在用户授权的当前动态页用临时书签验证单条及批量删除的取消、确认行为。此前版本已完成默认折叠、展开收起、双模块吸顶等实际页面检查；精确时间、菜单及按时间返回也已在此前版本完成页面验证。详细范围见[验证说明](docs/验证说明.md)。
+46项自动化测试通过；1.3.1在当前动态页对比验证菜单项的字体、字号、行高及留白一致。1.3.0已用临时书签验证单条及批量删除的取消、确认行为。此前版本已完成默认折叠、展开收起、双模块吸顶等实际页面检查；精确时间、菜单及按时间返回也已在此前版本完成页面验证。详细范围见[验证说明](docs/验证说明.md)。
 
 ## 功能
 
@@ -115,6 +115,7 @@
 
 | 历史版本 | 主要变化 |
 | --- | --- |
+| [1.3.1](https://github.com/SiH-zh/bilibili-dynamic-bookmarks/releases/tag/v1.3.1) | 标记菜单项沿用B站原生字号、行高及留白 |
 | [1.3.0](https://github.com/SiH-zh/bilibili-dynamic-bookmarks/releases/tag/v1.3.0) | 单条与批量删除增加二次确认 |
 | [1.2.2](https://github.com/SiH-zh/bilibili-dynamic-bookmarks/releases/tag/v1.2.2) | 版本小字与模块标题基线对齐，限定标题栏样式范围 |
 | [1.2.1](https://github.com/SiH-zh/bilibili-dynamic-bookmarks/releases/tag/v1.2.1) | 展开与收起改为蓝底白字，版本号移至标题右下侧 |
